@@ -1,0 +1,5 @@
+El video sobre la infraestructura de Mercado Libre me pareció súper interesante porque muestra cómo manejan algo tan grande sin que colapse. Lo que más me llamó la atención es que hacen miles de cambios al día y aun así el sistema sigue funcionando casi sin errores, y si algo falla se arregla rápido o vuelve a una versión anterior.
+
+También se nota que usan una arquitectura bien pensada (como microservicios), lo que les permite escalar y adaptarse fácil, sobre todo en momentos como la pandemia donde el tráfico aumentó mucho. Además, tienen herramientas propias que simplifican el trabajo de los desarrolladores, así ellos se enfocan más en programar que en configurar cosas.
+
+Igual hay varias cosas técnicas que cuestan entender al principio, pero con una base se hace más claro. En general, queda súper evidente que tomar buenas decisiones a tiempo y detectar errores temprano hace toda la diferencia en sistemas tan grandes.
